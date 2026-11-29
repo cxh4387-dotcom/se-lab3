@@ -1,0 +1,31 @@
+[1/1] Cleaning all built files...
+Cleaning... 30 files.
+[1/29] Building CXX object CMakeFiles/delivery_core.dir/src/domain_types.cpp.obj
+[2/29] Building CXX object CMakeFiles/delivery_core.dir/src/common.cpp.obj
+[3/29] Building CXX object CMakeFiles/delivery_core.dir/src/auth_service.cpp.obj
+[4/29] Building CXX object CMakeFiles/delivery_core.dir/src/cart_service.cpp.obj
+[5/29] Building CXX object CMakeFiles/delivery_core.dir/src/refund_service.cpp.obj
+[6/29] Building CXX object CMakeFiles/delivery_core.dir/src/audit_service.cpp.obj
+[7/29] Building CXX object CMakeFiles/delivery_core.dir/src/delivery_service.cpp.obj
+[8/29] Building CXX object CMakeFiles/delivery_core.dir/src/domain_rules.cpp.obj
+[9/29] Building CXX object CMakeFiles/delivery_core.dir/src/catalog_service.cpp.obj
+[10/29] Building CXX object CMakeFiles/delivery_core.dir/src/stats_service.cpp.obj
+[11/29] Building CXX object CMakeFiles/delivery_core.dir/src/order_service.cpp.obj
+[12/29] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj
+[13/29] Building CXX object CMakeFiles/delivery_tests.dir/tests/test_state_machine.cpp.obj
+[14/29] Building CXX object CMakeFiles/delivery_core.dir/src/memory_repository.cpp.obj
+[15/29] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj
+[16/29] Building CXX object CMakeFiles/delivery_tests.dir/tests/test_access_control.cpp.obj
+[17/29] Building CXX object CMakeFiles/delivery_tests.dir/tests/test_refund.cpp.obj
+[18/29] Building CXX object CMakeFiles/delivery_tests.dir/tests/test_inventory.cpp.obj
+[19/29] Building CXX object CMakeFiles/delivery_tests.dir/tests/test_order_service.cpp.obj
+[20/29] Linking CXX static library libdelivery_core.a
+[21/29] Building CXX object CMakeFiles/delivery_cli.dir/apps/main.cpp.obj
+[22/29] Building CXX object _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj
+[23/29] Linking CXX executable delivery_cli.exe
+[24/29] Building CXX object _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj
+[25/29] Linking CXX static library lib\libgtest.a
+[26/29] Linking CXX static library lib\libgtest_main.a
+[27/29] Linking CXX static library lib\libgmock.a
+[28/29] Linking CXX static library lib\libgmock_main.a
+[29/29] Linking CXX executable delivery_tests.exe

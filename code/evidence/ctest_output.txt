@@ -1,0 +1,73 @@
+Test project D:/软件工程/今年模板/实验3_251220048_曹旭航/code/build
+      Start  1: AccessControlTest.CustomerCannotDriveTheKitchen
+ 1/34 Test  #1: AccessControlTest.CustomerCannotDriveTheKitchen ..................   Passed    0.04 sec
+      Start  2: AccessControlTest.AdminCannotPlaceAnOrder
+ 2/34 Test  #2: AccessControlTest.AdminCannotPlaceAnOrder ........................   Passed    0.04 sec
+      Start  3: AccessControlTest.MerchantCannotAuditQualification
+ 3/34 Test  #3: AccessControlTest.MerchantCannotAuditQualification ...............   Passed    0.05 sec
+      Start  4: AccessControlTest.RiderCannotTouchAnotherRidersTask
+ 4/34 Test  #4: AccessControlTest.RiderCannotTouchAnotherRidersTask ..............   Passed    0.04 sec
+      Start  5: AccessControlTest.MerchantCannotReadAnotherShopsOrders
+ 5/34 Test  #5: AccessControlTest.MerchantCannotReadAnotherShopsOrders ...........   Passed    0.04 sec
+      Start  6: AccessControlTest.RiderMustGiveAReasonToReportFailure
+ 6/34 Test  #6: AccessControlTest.RiderMustGiveAReasonToReportFailure ............   Passed    0.04 sec
+      Start  7: AccessControlTest.LockedAccountCannotLogin
+ 7/34 Test  #7: AccessControlTest.LockedAccountCannotLogin .......................   Passed    0.04 sec
+      Start  8: RefundTest.CancellationCreatesRefundingRecord
+ 8/34 Test  #8: RefundTest.CancellationCreatesRefundingRecord ....................   Passed    0.03 sec
+      Start  9: RefundTest.FailedRefundKeepsOrderCancelled
+ 9/34 Test  #9: RefundTest.FailedRefundKeepsOrderCancelled .......................   Passed    0.03 sec
+      Start 10: RefundTest.SuccessfulRetryMarksOrderRefunded
+10/34 Test #10: RefundTest.SuccessfulRetryMarksOrderRefunded .....................   Passed    0.03 sec
+      Start 11: RefundTest.CannotRefundTwice
+11/34 Test #11: RefundTest.CannotRefundTwice .....................................   Passed    0.03 sec
+      Start 12: RefundTest.OnlyAdminCanRetryRefund
+12/34 Test #12: RefundTest.OnlyAdminCanRetryRefund ...............................   Passed    0.03 sec
+      Start 13: RefundTest.FailedRefundsAreListedForTheAdminQueue
+13/34 Test #13: RefundTest.FailedRefundsAreListedForTheAdminQueue ................   Passed    0.03 sec
+      Start 14: InventoryTest.TryDeductIsAtomicUnderContention
+14/34 Test #14: InventoryTest.TryDeductIsAtomicUnderContention ...................   Passed    0.03 sec
+      Start 15: InventoryTest.HundredConcurrentOrdersOnlySellAvailableStock
+15/34 Test #15: InventoryTest.HundredConcurrentOrdersOnlySellAvailableStock ......   Passed    0.04 sec
+      Start 16: InventoryTest.ReleaseIsIdempotentPerOrder
+16/34 Test #16: InventoryTest.ReleaseIsIdempotentPerOrder ........................   Passed    0.03 sec
+      Start 17: InventoryTest.SoldOutDishCannotBeAddedAgain
+17/34 Test #17: InventoryTest.SoldOutDishCannotBeAddedAgain ......................   Passed    0.03 sec
+      Start 18: OrderServiceTest.SubmitCreatesPendingOrderWithServerTotal
+18/34 Test #18: OrderServiceTest.SubmitCreatesPendingOrderWithServerTotal ........   Passed    0.03 sec
+      Start 19: OrderServiceTest.SameIdempotencyKeyReturnsTheSameOrder
+19/34 Test #19: OrderServiceTest.SameIdempotencyKeyReturnsTheSameOrder ...........   Passed    0.03 sec
+      Start 20: OrderServiceTest.SecondUnfinishedOrderForTheSameShopIsRejected
+20/34 Test #20: OrderServiceTest.SecondUnfinishedOrderForTheSameShopIsRejected ...   Passed    0.03 sec
+      Start 21: OrderServiceTest.PriceSnapshotSurvivesLaterPriceChange
+21/34 Test #21: OrderServiceTest.PriceSnapshotSurvivesLaterPriceChange ...........   Passed    0.03 sec
+      Start 22: OrderServiceTest.RejectRegistersRefundAndReleasesStock
+22/34 Test #22: OrderServiceTest.RejectRegistersRefundAndReleasesStock ...........   Passed    0.03 sec
+      Start 23: OrderServiceTest.RejectWithoutReasonIsRejected
+23/34 Test #23: OrderServiceTest.RejectWithoutReasonIsRejected ...................   Passed    0.03 sec
+      Start 24: OrderServiceTest.TimeoutCancelsPendingOrderAndRestoresStock
+24/34 Test #24: OrderServiceTest.TimeoutCancelsPendingOrderAndRestoresStock ......   Passed    0.03 sec
+      Start 25: OrderServiceTest.TimeoutDoesNotTouchOrderAlreadyAccepted
+25/34 Test #25: OrderServiceTest.TimeoutDoesNotTouchOrderAlreadyAccepted .........   Passed    0.03 sec
+      Start 26: OrderServiceTest.FullHappyPathEndsCompleted
+26/34 Test #26: OrderServiceTest.FullHappyPathEndsCompleted ......................   Passed    0.03 sec
+      Start 27: OrderServiceTest.CannotAcceptOrderOfAnotherShop
+27/34 Test #27: OrderServiceTest.CannotAcceptOrderOfAnotherShop ..................   Passed    0.03 sec
+      Start 28: OrderStateMachineTest.AllowsExactlyTheDocumentedTransitions
+28/34 Test #28: OrderStateMachineTest.AllowsExactlyTheDocumentedTransitions ......   Passed    0.03 sec
+      Start 29: OrderStateMachineTest.RejectsEveryOtherCombination
+29/34 Test #29: OrderStateMachineTest.RejectsEveryOtherCombination ...............   Passed    0.03 sec
+      Start 30: OrderStateMachineTest.TerminalStatesHaveNoOutgoingEdge
+30/34 Test #30: OrderStateMachineTest.TerminalStatesHaveNoOutgoingEdge ...........   Passed    0.03 sec
+      Start 31: OrderStateMachineTest.EnsureTransitionThrowsConflict
+31/34 Test #31: OrderStateMachineTest.EnsureTransitionThrowsConflict .............   Passed    0.03 sec
+      Start 32: OrderStateMachineTest.ForbiddenShortcutsAreRejected
+32/34 Test #32: OrderStateMachineTest.ForbiddenShortcutsAreRejected ..............   Passed    0.03 sec
+      Start 33: PermissionMatrixTest.RolesAreLimitedToTheirOwnActions
+33/34 Test #33: PermissionMatrixTest.RolesAreLimitedToTheirOwnActions ............   Passed    0.03 sec
+      Start 34: ValidationTest.RejectsBadPhoneAndPrice
+34/34 Test #34: ValidationTest.RejectsBadPhoneAndPrice ...........................   Passed    0.03 sec
+
+100% tests passed out of 34
+
+Total Test time (real) =   1.18 sec

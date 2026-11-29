@@ -39,8 +39,10 @@ enum class Action {
 bool RoleCan(Role role, Action action);
 std::string ToString(Action action);
 
-// The nine allowed transitions of REQ-029. Everything else is rejected, which
-// is what the "72 combinations" test verifies.
+// The twelve allowed edges of REQ-029. The design report groups three refund
+// edges into one rule; the implementation keeps them separate so that each can
+// be tested. Everything else is rejected, which is what the exhaustive
+// 9 x 8 pair test verifies.
 class OrderStateMachine {
  public:
   static bool CanTransit(OrderStatus from, OrderStatus to);

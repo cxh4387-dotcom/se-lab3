@@ -1,0 +1,6 @@
+Done processing include\delivery\common.h
+Done processing include\delivery\domain_rules.h
+Done processing include\delivery\domain_types.h
+Done processing include\delivery\memory_repository.h
+Done processing include\delivery\repositories.h
+Done processing include\delivery\services.h

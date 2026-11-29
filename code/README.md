@@ -86,6 +86,9 @@ cpplint --recursive --root=. src apps tests
 
 ## 6. 与实验二设计的差异
 
+- 类图有 14 个类，代码落地 12 个核心实体和 7 个枚举（比设计新增
+  `AuditStatus`）。`Address` 折叠为订单的地址/电话快照，`OutboxEvent`
+  暂未实现，当前用同步审计日志替代；这两处都在报告 2.2 节说明。
 - 设计报告把 `拒单 / 取消 / 配送失败 → 已退款` 合并计为 1 条规则，因此写的是
   “9 条白名单”；实现时把三条边分开，并显式建模 `配送失败 → 重新派单 → 配送中`，
   合法边共 12 条。测试 `OrderStateMachineTest` 按 12 条断言，并验证其余
@@ -108,3 +111,14 @@ cpplint --recursive --root=. src apps tests
 - 数据仅保存在进程内存，退出即丢失；持久化留作后续 TODO。
 - 短信验证码、地图距离计算、对象存储上传均以桩替代。
 - 未实现图形界面（任务书不强制要求）。
+
+## 9. 实验证据
+
+`evidence/` 保存本次实测日志，报告中的截图与数字均来自这些文件：
+
+| 文件 | 内容 |
+|---|---|
+| `build_output.txt` | Ninja 增量构建的 18 个步骤，退出码 0 |
+| `demo_output.txt` | `delivery_cli --demo` 的 11 步完整输出 |
+| `ctest_output.txt` | 34 个 GoogleTest 用例全部通过，耗时 1.27 s |
+| `cpplint_include.txt` / `cpplint_src.txt` | cpplint 全量检查，25 个文件均无问题 |
